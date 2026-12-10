@@ -1,0 +1,50 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloud 9</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <button id="cart-button">Cart (<span id="cart-count">0</span>)</button>
+    </header>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Cloud 9</h1>
+        <h2>Dream Cars and Bikes</h2>
+        <p>Find your dream car or motorcycle.</p>
+        <a href="#collection" class="button"> Explore Collection </a>
+      </div>
+    </section>
+
+    <div class="filters">
+      <label for="price-filter">Filter by price:</label>
+      <select id="price-filter">
+        <option value="all">All Prices</option>
+        <option value="under50000">Under $50,000</option>
+        <option value="50000-100000">$50,000 - $100,000</option>
+        <option value="100000-500000">$100,000 - $500,000</option>
+        <option value="500000-1000000">$500,000 - $1,000,000</option>
+        <option value="over1000000">Over $1,000,000</option>
+      </select>
+    </div>
+
+    <section class="collection" id="collection">
+      <div class="container"></div>
+    </section>
+
+    <section class="shopping-cart" id="shopping-cart">
+      <h2>Shopping Cart</h2>
+
+      <div id="cart-items">
+        <p>Your cart is empty.</p>
+      </div>
+
+      <h3>Total: $<span id="cart-total">0</span></h3>
+
+      <button id="clear-cart">Clear Cart</button>
+    </section>
+    <script src="appp.js"></script>
+  </body>
+</html>
